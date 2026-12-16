@@ -1,0 +1,13 @@
+dialog.fam-modal{width:min(94vw,528px)}
+.fam-panel .check{margin:12px 0 9px;cursor:pointer;min-height:32px}
+.fam-panel>label[for]{font-weight:650;font-size:.92rem}
+.fam-panel .toolbar{margin-top:14px}
+.fam-panel .fam-info{margin-top:8px}
+.fam-panel .wide{margin-top:10px}
+#famCopy{line-height:1.6;background:#f5faf9;max-height:36dvh;min-height:120px}
+#famPreview{scroll-margin-top:12px}
+#famPreview img{display:block;max-width:100%;width:100%;height:auto;border-radius:14px;border:1px solid var(--edge);-webkit-touch-callout:default;user-select:auto}
+#famPreview .helper{margin:10px 0}
+#famPreview a{text-decoration:none}
+@media(max-width:355px){.fam-panel .toolbar .btn{font-size:.88rem;padding-inline:4px}.fam-panel .helper{font-size:.84rem}.fam-panel .wide{font-size:.9rem}}
+#famLink{margin:4px 0 0}.fam-panel #famLink+p{margin:9px 0 15px}.fam-panel label.check{margin:10px 0}.fam-panel .helper{font-size:.89rem}

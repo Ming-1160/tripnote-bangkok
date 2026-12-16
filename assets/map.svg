@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="136" viewBox="0 0 200 136" fill="none">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M36 115c-2-5 24-12 68-13 28-1 64 0 64 8s-50 17-87 15c-25-1-43-4-45-10Z" fill="#f1f5f4"/>
+<g transform="rotate(-7 101 82)">
+<path d="M46 51 86 61 121 48 154 57 164 117 123 106 83 117 32 103Z" fill="#fff9e8" stroke="white" stroke-width="8"/>
+<clipPath id="m"><path d="M46 51 86 61 121 48 154 57 164 117 123 106 83 117 32 103Z"/></clipPath>
+<g clip-path="url(#m)">
+<path fill="#a8dfc9" d="M29 50h41l-6 23-15 4-12 31H24zM134 54l18-11 40 64-31-8-21-11zM91 105l23-11 21 14-31 10z"/>
+<path stroke="#8ed9e6" stroke-width="12" d="M26 90q12-12 38-6t44-10 64 0"/>
+<path stroke="#fff" stroke-width="5" d="m71 41-9 37-13 42M68 81l43 20 25-22-12-37M89 48l15 23 34 26 32 5M20 62l120 42M110 52 91 90l-11 33"/>
+<path d="M86 59 121 45l2 61-40 12" fill="#42aca5" opacity=".16"/>
+<path d="m67 100 10-11 5 6-8 10zM129 61l17-5 4 6-11 9z" fill="#ffd37d"/>
+</g>
+<path d="M46 51 86 61 121 48 154 57 164 117 123 106 83 117 32 103Z" stroke="#74afab" stroke-width="2.2"/>
+<path d="m86 61-3 56m38-69 2 58" stroke="#83bdb4" stroke-width="1.6"/>
+<path stroke="#146f6c" stroke-width="2.7" stroke-dasharray="3 6" d="M55 94c10 2 22 2 24-10s-10-16-15-11-1 18 14 15l27-6"/>
+<circle cx="54" cy="94" r="4" fill="#007f74" stroke="#fff" stroke-width="2"/>
+</g>
+<ellipse cx="105" cy="84" rx="12" ry="4.5" fill="#15635a" opacity=".2"/>
+<g transform="rotate(9 105 81)">
+<path d="M105 82c-5-7-25-29-25-44a25 25 0 1 1 50 0c0 14-19 36-25 44Z" fill="#ff7647" stroke="#fff" stroke-width="3.6"/>
+<path d="M105 79.5c3-15 20-29 19-45-.7-8-5-15-12-18 13 5 17 14 16 24-1 11-13 27-23 39.5Z" fill="#eb5831"/>
+<circle cx="105" cy="38" r="9.5" fill="#fff9f2"/>
+</g>
+<path d="M52 22v13m-6-6h12m101 1v11m-5-5h10" stroke="#ffb23c" stroke-width="3"/>
+<path d="m22 65 7 2m-4-13 9 6m135 14 8-5m-6 14 11-1" stroke="#57bdb3" stroke-width="3"/>
+<circle cx="142" cy="17" r="3" fill="#7acac2"/><circle cx="24" cy="94" r="2.7" fill="#ffb03d"/>
+</g></svg>
