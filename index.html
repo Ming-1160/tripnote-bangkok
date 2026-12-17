@@ -16,8 +16,32 @@
 <link rel="stylesheet" href="city.css">
 <link rel="stylesheet" href="family.css">
 <link rel="stylesheet" href="travel.css">
-<script src="journey-20261217.js" defer></script>
+<script src="journey-20261217.js?v=17-evening" defer></script>
 <style>
+.gift-list{margin:12px 0;background:#fff9ed;border:1px solid #ecddbc;border-radius:16px;overflow:hidden;line-height:1.45;color:#243c43}
+.gift-list a{color:#006459;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gift-list p{margin:0 14px 10px;font-size:.85rem;color:#525e59}
+.gift-list .night-links{display:flex;align-items:center;flex-wrap:wrap;gap:0 12px;padding:0 14px;font-size:.91rem;justify-content:space-between}
+.night-links a,.gift-row a{display:inline-flex;align-items:center;min-height:44px}
+.gift-list summary{font-weight:700;padding:13px 14px;cursor:pointer;font-size:.95rem;color:#784023}
+.night-links~details{border-top:1px solid #ecddbc}
+.gift-list summary span{float:right;font-variant-numeric:tabular-nums}
+.gift-list h4{margin:0;padding:9px 14px;background:#faedd1;color:#623a16;font-size:.93rem}
+.gift-list .gift-row{background:white;display:flex;align-items:center;gap:8px;justify-content:space-between;padding:0 14px;border-top:1px solid #eee9dc}
+.gift-row label{flex:1;display:flex;align-items:center;cursor:pointer;min-height:46px;padding:9px 0;gap:10px;margin:0;font-size:.92rem}
+.gift-row small{display:block;font-size:.86rem;color:#506471}
+.gift-row a{font-size:.86rem;flex-shrink:0}
+.gift-row input[type=checkbox]{width:21px;height:21px;flex-shrink:0;accent-color:#006b63;margin:0}
+.gift-row input:checked+span b{text-decoration:line-through;color:#647776}
+@media(max-width:372px){.gift-list summary{font-size:.86rem}.gift-list .night-links{gap:0 6px;font-size:.8rem}}
+.jj-stops{margin:12px 0 0;padding:12px 14px;background:#f0f8f5;border:1px solid #d1e2df;border-radius:14px;line-height:1.45;color:#173a40}
+.jj-stops>strong{color:#005a56;font-size:.95rem}
+.jj-stops label{display:flex;align-items:center;gap:12px;min-height:50px;padding:8px 0;cursor:pointer;margin:0;font-weight:400}
+.jj-stops label+label{border-top:1px solid #d1e2df}
+.jj-stops input[type=checkbox]{margin:0;flex:0 0 21px;width:21px;height:21px;accent-color:#006b63}
+.jj-stops label span span{display:block;font-size:.94rem;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.jj-stops input:checked+span b{color:#506471;text-decoration:line-through}
+.jj-stops small{display:block;color:#4c6366;font-size:.84rem;margin-top:3px}
 .takeout{margin:12px 0;border:1px solid #d1e2df;border-radius:16px;background:#fff;overflow:hidden;font-size:.95rem;color:#173a40;line-height:1.6}
 .takeout .links17{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#e6f4f0;padding:3px 0}
 .takeout .links17>*{display:flex;align-items:center;justify-content:center;color:#005a56;font-weight:700;font-size:clamp(.78rem,3.3vw,.94rem);text-decoration:none;min-height:43px;text-align:center;padding:0 1px}
@@ -86,5 +110,5 @@
 <div id="phoneTray"></div>
 <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
 <div id="toast" role="status"></div>
-<noscript><p style="padding:1em">請啟用 JavaScript 編輯行程，或<a href="Bangkok-17-20-Plan.pdf">睇 17–20 日行程 PDF</a>。</p></noscript>
+<noscript><p style="padding:1em">請啟用 JavaScript 編輯行程，或<a href="Bangkok-17-20-Plan.pdf?v=17-evening">睇 17–20 日行程 PDF</a>。</p></noscript>
 </body></html>
