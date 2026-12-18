@@ -2686,6 +2686,37 @@ Object.assign(tripDays[3],{
  links:[['恰圖恰','https://www.chatuchakmarket.org/tips-and-faqs/'],['賽車收費','https://www.topkartbangkok.com/go-karting-prices/'],['Platinum POP','https://theplatinumgroup.co.th/platinum-pop-food-beauty-destination-lai-jie-tofu-mega-mart-eveandboy/'],['二手市集',festivalLink]],
  picks:[['ortorkor','曼谷水果市場 · 午餐後備','chatuchak'],['platinum','水門買衫 · 另一商場','tofu'],['centralworld','後備 · 晚飯同逛街','tofu'],['goang','水門雞飯','tofu'],['muji','泰式零食 · 4 樓 I 區','centralworld'],['flour','麵包布甸 · 7 樓 Beacon','centralworld'],['rink','室內活動','centralworld']]
 });
+// Keep the previous defaults for people with a locally saved itinerary.
+const previousFriday=baseDay(2),previousSaturday=baseDay(3);
+const bigCInfo='https://blog-corporate.bigc.co.th/bigc-rajdamri-bangkok-a-complete-floor-guide-what-tourists-shouldnt-miss/';
+const tofuInfo=spots.find(s=>s.id==='tofu').url,kartInfo=spots.find(s=>s.id==='topkart').url;
+revise('centralworld',{hours:'每日 10:00–22:00',loc:'999/9 Rama I Rd · BTS Chit Lom',map:'centralwOrld เซ็นทรัลเวิลด์ 999/9 ถนนพระรามที่ 1 กรุงเทพฯ',url:worldInfo});
+revise('tofu',{name:'TOFU · Platinum POP',desc:'認住 Big C 旁邊嘅 Platinum POP 1 樓，門牌 111。先睇面膜、防曬同細包裝護膚品，預時間排隊畀錢。'});
+revise('topkart',{updates:[['七個人想同場','普通場要即場排隊。買飛前先問等幾耐、七個人可唔可以同場，同埋香港學生證有冇優惠。','聯絡車場','https://www.topkartbangkok.com/contact/']]});
+revise('bigc',{name:'Big C Ratchadamri',map:'Big C Supercenter Ratchadamri บิ๊กซี ราชดำริ 97/11 ถนนราชดำริ กรุงเทพฯ',hours:'2–3 樓 09:00–00:00 · 4 樓美食廣場 09:00–21:00',url:bigCInfo,desc:'2 樓搵泰茶、椰子脆卷同果乾。睇清楚包裝、淨重同食用日期。買好手信就上 4 樓美食廣場食晚飯。'});
+Object.assign(tripDays[2],{
+ title:'centralwOrld、TOFU、TopKart 同 Big C',
+ intro:'09:30 由 Shama 出發。先行商場同食午飯，再買藥妝、玩卡丁車。大袋手信留到最後先買。',
+ plan:[
+  ['centralworld',165,'4 樓 I 區 MUJI 睇泰式零食。想食布甸去 7 樓 Beacon 區 Flour n Flutter。喺商場食午飯，12:45 集合。'],
+  ['tofu',70,'Big C 旁 Platinum POP 1 樓，認住門牌 111。揀面膜、防曬同小包裝，14:10 出發去車場。'],
+  ['topkart',100,'着包趾鞋。普通場即場排隊，先問七個人可唔可以同場。成人普通車每節 8 分鐘 ฿700。預 16:10 離開。'],
+  ['bigc',210,'2 樓搵 Doi Kham 芒果乾、Thong Ampai 椰子脆卷同手標金裝茶包。19:00 上 4 樓美食廣場食晚飯，20:00 集合返酒店。']
+ ],
+ notes:[['分組行街','12:45 喺 centralwOrld 集合，行天橋去 Platinum POP 1 樓嘅 TOFU。小心去錯另一間 Platinum Fashion Mall。'],
+ ['學生優惠','TopKart 平日 17:00 前賽車有學生八折，未確認香港學生證適用。帶埋學生證，買飛前先問清楚。網上買飛唔會留時段。'],
+ ['落雨或等太耐','離開 TOFU 前先問車場有冇開。停場就直接行去隔籬 Big C，想玩車可以留到星期六再決定。'],
+ ['七人返酒店','20:00 分兩架車，兩架都揀 Shama Sukhumvit Bangkok，認住 Sukhumvit Soi 4。預計 20:35 到酒店。']],
+ links:[['centralwOrld',worldInfo],['午餐選擇','https://www.centralworld.co.th/en/news/CTW-Where-to-Eat-at-centralwOrld'],['TOFU 樓層',tofuInfo],['TopKart 收費',kartInfo],['聯絡車場','https://www.topkartbangkok.com/contact/'],['Big C 樓層',bigCInfo]],
+ picks:[['muji','4 樓 I 區 · 泰式零食','centralworld'],['flour','7 樓 Beacon · 麵包布甸','centralworld'],['rink','想玩先去 · 室內溜冰','centralworld'],['goang','水門雞飯 · 午餐後備','tofu'],['platinum','水門買衫 · 另一商場','tofu']]
+});
+Object.assign(tripDays[3],{
+ title:'恰圖恰同 DD Mall 紅樓',intro:'早上行週末市集，過對面紅樓睇古著同食午飯。13:30 集合，下午自由活動。',
+ plan:tripDays[3].plan.slice(0,2),
+ notes:[...tripDays[3].notes.slice(0,2),['午飯之後','可以繼續行，或者搭 MRT 轉 BTS 返酒店。星期五漏咗賽車或買手信，先考慮再去水門。']],
+ links:[tripDays[3].links[0],['紅樓樓層','https://www.funliday.com/posts/bangkok-chatuchakmarket-ddmall-guide-tw/']],
+ picks:[['ortorkor','曼谷水果市場 · 午餐後備','chatuchak']]
+});
 Object.assign(tripDays[4],{
  title:'榮泰、超市與返程',intro:'先確認返程機場同離店時間，夠時間先去榮泰同 EmSphere。',
  plan:[['rung',45,'已安排寄存行李、趕得切上機先去。素坤逸 26 巷左邊 21/2，叫肉碎湯粉或乾撈麵。'],['emsphere',60,'去 G 層 Gourmet Market 補椰子糖同泰式脆卷。留意食用限期同重量。'],['shama',20,'返酒店取好行李，確認機場同航班後再出發。']],
@@ -2694,6 +2725,13 @@ Object.assign(tripDays[4],{
  picks:[['brainwake','早機留酒店','^'],['thongsmith','近酒店替代 · 5 樓','^'],['outlet','只限確認 BKK 晚機','^'],['benjasiri','超市附近休息','rung']]
 });
 const revisedLegs={
+ 'shama-centralworld':[30,'行去 BTS Nana，往 Khu Khot 方向搭兩站到 Chit Lom，沿天橋入商場','transit'],
+ 'centralworld-tofu':[15,'經天橋行去 Big C 旁嘅 Platinum POP，去 1 樓搵 TOFU','walking'],
+ 'centralworld-topkart':[25,'經天橋往水門，跟地圖行去 Phetchaburi Road 嘅車場入口','walking'],
+ 'tofu-topkart':[20,'步行去 Phetchaburi Road 1087/170，預時間過馬路同搵入口','walking'],
+ 'topkart-bigc':[20,'由車場步行返 Ratchadamri 路，入 Big C 上 2 樓','walking'],
+ 'ddmall-shama':[50,'MRT Kamphaeng Phet 去 Sukhumvit，轉 BTS Asok 到 Nana，再步行返酒店','transit'],
+ 'ddmall-tofu':[50,'分兩架車去 Platinum POP，兩架都揀 Ratchadamri 路 111 號','driving'],
  'iconsiam-tui':[15,'分兩架車去 เจริญนคร 16 分店。塞車就提早走','driving'],
  'tui-makkha':[65,'兩架車都揀 DoubleTree by Hilton Bangkok Ploenchit，預埋過河、塞車同上樓時間','driving'],
  'makkha-shama':[15,'落返酒店大堂，步行返 Shama，按地圖行公眾通道','walking'],
@@ -2701,7 +2739,7 @@ const revisedLegs={
  'emsphere-roof':[35,'BTS Phrom Phong 到 Asok，轉 MRT Sukhumvit 到 Si Lom','transit'],
  'roof-centralworld':[30,'BTS Sala Daeng 去 Siam，沿天橋行去 centralwOrld','transit'],
  'centralworld-bigc':[15,'沿天橋過對面，認住 Big C Ratchadamri','walking'],
- 'tofu-bigc':[15,'離開 Platinum POP，步行到 Big C，先食飯再補漏','walking'],
+ 'tofu-bigc':[15,'離開 Platinum POP，步行到隔籬 Big C 上 2 樓','walking'],
  'tofu-shama':[35,'帶住藥妝可分兩架車返酒店','driving'],
  'bigc-shama':[35,'買完重嘢先分兩架車返酒店，塞車就搭 BTS Chit Lom 去 Nana','driving'],
  'shama-mbk':[35,'BTS Nana 到 Siam 轉是隆線，一站到 National Stadium','transit'],
@@ -2766,7 +2804,7 @@ const key='tripnote-bangkok-github-20261216-v1';
 const noticeURL='https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/567792';
 const marketURL='https://www.chatuchakmarket.org/tips-and-faqs/';
 const seededDay=d=>d?baseDay(d):baseDay(d).map(i=>({...i,status:'done'}));
-const newPlan=()=>({days:weekdays.map((_,d)=>seededDay(d)),fav:[],day:0,seed:4});
+const newPlan=()=>({days:weekdays.map((_,d)=>seededDay(d)),fav:[],day:0,seed:5});
 const oldMarketNote='M 層睇展，B1 揀狗狗手信。6 樓玩街機，G 層買小食、睇河景，5 樓食海鮮。詳見上面樓層指南。';
 const oldWorldNote='4 樓 I 區 MUJI 睇泰式零食，7 樓 Beacon 區 Flour n Flutter 布甸同麵包。食晚飯，再睇有冇時間行二手市集。';
 function upgradeShopping(days){
@@ -2778,13 +2816,13 @@ function upgradeShopping(days){
  if(mall&&day.at(-1)===mall&&!mall.status){
   for(const i of baseDay(1).slice(-2))if(!day.some(j=>j.id===i.id))day.push(i);
  }
+}
+function upgradeFourStops(days,seed){
  const untouched=(a,b)=>a.length===b.length&&a.every((x,k)=>!x.status&&!x.delay&&!x.time&&x.mins===b[k].mins&&x.note===b[k].note&&x.id===b[k].id);
- const fri=days[2];
- if(untouched(fri,excursion)||untouched(fri,excursion.slice(0,4))){
-  days[2]=baseDay(2);
-  const sat=days[3],last=sat.at(-1);
-  if(last&&untouched([last],[{id:'centralworld',mins:150,note:oldWorldNote}])&&!sat.some(i=>i.id==='bigc'))sat.splice(-1,1,baseDay(3).at(-1));
- }
+ const [fri,sat]=days.slice(2,4);
+ const oldSaturday=previousSaturday.slice(0,4).concat({id:'centralworld',mins:150,note:oldWorldNote});
+ if(untouched(fri,previousFriday)||(seed===3&&(untouched(fri,excursion)||untouched(fri,excursion.slice(0,4)))))days[2]=baseDay(2);
+ if(untouched(sat,previousSaturday)||untouched(sat,oldSaturday))days[3]=baseDay(3);
 }
 const daily='順路推介';
 function dailyOn(){return cat===daily&&view==='spots'&&!term}
@@ -2797,7 +2835,8 @@ function seedStored(stored){
   stored.days=stored.days.map((day,d)=>changed[d]?day:seededDay(d).filter(item=>item.id==='shama'||!keep.has(item.id)));
  }
  if(stored.seed===3)upgradeShopping(stored.days);
- stored.seed=4;
+ if(stored.seed===3||stored.seed===4)upgradeFourStops(stored.days,stored.seed);
+ stored.seed=5;
  return stored;
 }
 function readState(){
@@ -3297,8 +3336,8 @@ function symbol(rain,cloud){
 const dayAdvice=[
  ['短袖、薄長褲同波鞋。機艙同商場有冷氣，薄外套放隨身袋。','落雨留喺 Siam Paragon，晚餐都喺商場解決。'],
  ['短袖、輕身袋同好行嘅鞋，搭船前收好手機。','帶摺遮。大雨可縮短三聘巷，改搭金線去 ICONSIAM。'],
- ['快乾衫同防滑波鞋。帶水，車上可加薄外套。','落雨就取消湖邊散步，直接入 Central Park 商場。'],
- ['市集帶帽同水。玩卡丁車要着包趾鞋。','市集太熱就入紅樓。落雨先問賽車場，未開就去 TOFU。'],
+ ['去 TopKart 要着包趾鞋，帶埋學生證同摺遮。','離開 TOFU 前確認賽道有冇開。停場就直接去 Big C。'],
+ ['行市集帶帽同水，着對好行嘅鞋。','大雨或太熱就早啲過紅樓，留喺室內食午飯。'],
  ['短袖配薄長褲，外套留喺手提行李。帶個摺袋裝最後買嘅手信。','留喺 Central Embassy 食飯，預多啲時間返酒店。']
 ];
 function advice(d){
@@ -3596,8 +3635,10 @@ function famTrip(d){
    tui:'Tui Mookata · เจริญนคร 16',
    makkha:'DoubleTree by Hilton Ploenchit 7 樓 · 建議 21:00 按摩，七位未預約',
    iconsiam:d===1?'B1 狗狗零食 → G 層超市 → 4 樓手信 → 6 樓 After You。17:35 G 層 River Park 集合。':'',
-   centralworld:d===2?'MUJI 4 樓 I 區 · 7 樓下午茶同晚飯':'',
-   bigc:d===3?'後備 · 買齊可以略過':'Doi Kham 芒果乾、椰子卷、手標金裝茶包',
+   centralworld:d===2?'4 樓 I 區 MUJI · 7 樓 Beacon 區 Flour n Flutter':'',
+   tofu:'Platinum POP 1 樓 · 111 ถนนราชดำริ',
+   topkart:'TopKart Bangkok · 着包趾鞋，即場問七人同場及輪候時間',
+   bigc:d===3?'後備 · 買齊可以略過':'Big C Ratchadamri · 2 樓買手信，4 樓食晚飯',
    emsphere:d===2?'G 層 Gourmet Market · 椰子糖、鹹蛋黃即食麵':''
   };
   const detail=shareNotes[s.id]?shareNotes[s.id]:s.id==='chatuchak'?'Chatuchak Weekend Market · '+marketRoute:s.en&&s.en!==name&&!home?s.en:'';
@@ -3709,9 +3750,9 @@ function famImage(trip){
  return png;
 }
 function openTripShare(){
- const link=new URL('./',location.href).href;
+ const link=new URL('./?v=18-four',location.href).href;
  const dates=weekdays.map((_,i)=>'<option value="'+i+'" '+(i===state.day?'selected':'')+'>'+dayText(i)+'</option>').join('');
- const companion=portable?'':'<div class="portable"><a href="Bangkok-17-20-Plan.pdf?v=17-evening" download="Bangkok-17-20-Plan.pdf">17–20 日行程 PDF</a><a href="breakfast.html">酒店早餐外賣</a><a href="reviews.html?v=17-evening">旅客評價</a><p class="helper">下載 PDF 可離線睇原定行程。修改後嘅行程可用圖片分享。</p></div>';
+ const companion=portable?'':'<div class="portable"><a href="Bangkok-17-20-Plan.pdf?v=18-four" download="Bangkok-17-20-Plan.pdf">17–20 日行程 PDF</a><a href="breakfast.html">酒店早餐外賣</a><a href="reviews.html?v=18-four">旅客評價</a><p class="helper">下載 PDF 可離線睇原定行程。修改後嘅行程可用圖片分享。</p></div>';
  show('<section class="modal-content fam-panel"><h2 id="dialogTitle">分享行程</h2>'+
  '<button id="famLink" class="btn wide">'+icon('copy')+'複製旅伴網址</button><p class="helper fam-info">有網址就可以睇原定行程同酒店，毋須登入。各自修改唔會同步。要分享你改過嘅安排，請用下面嘅文字或圖片。</p>'+
  '<label for="famDate">揀分享日期</label><select id="famDate">'+dates+'<option value="all">五日行程 · 文字版</option></select>'+
@@ -3964,8 +4005,8 @@ function displayName(d){
 const planPanels=[
  ['到埗日回顧','兩餐美食廣場同蟹肉炒飯已經試過。水門夜市行過，之後集中去未試過嘅餐廳。'],
  ['ICONSIAM 手信樓層、晚餐同按摩','MBK 嘅 Google 留言讚交通方便、貨品多，亦有人話推銷進取。三聘市場嘅批發價視乎數量，有店要買十件以上。先問單價，唔使為折扣買多。'],
- ['兩間超市點分工同集合時間','先喺 EmSphere 揀特色食品，重嘢留到 Big C 買。唔好兩間超市買重複，剔咗嘅手信會保留喺呢部手機。'],
- ['恰圖恰檔位、古著同藥妝','IG 留言提到紅樓有冷氣同餐飲，但 Google 留言話個別古著偏貴。TOFU 新店喺 Threads 有人讚大好行，亦有人覺得唔值得專程去。先列清單，買完就走。'],
+ ['四站路線、集合時間同落雨後備','先行 centralwOrld 同食午飯。試完護膚品，14:10 離開 Platinum POP，預 20 分鐘行到 TopKart。大包手信留返玩車後先買，唔使拎住周圍行。'],
+ ['恰圖恰檔位、古著同午飯','約定 12:10 喺 MRT Kamphaeng Phet 2 號出口地面集合，再過紅樓。先行古著舖，上 6 樓食午飯。下晝自由活動。'],
  ['返程取行李與最後補貨','EmSphere 嘅 IG 留言有提到個別貨品價高。只補缺貨，唔預設有旅客折扣。要先核對回程機場、起飛時間同七人連行李嘅車位。']
 ];
 const mallPlan=[
@@ -3980,18 +4021,18 @@ const mallPlan=[
 const giftGroups={
  1:[['MBK · 先睇尺碼',[[810,'3 樓 D 區 · 大象褲','กางเกงช้าง'],[811,'G 層 Tops · 一口包味薯片','Lay’s เมี่ยงคำ']]],
  ['ICONSIAM · 由下行上去',[[812,'B1 · Pet Safari 白番薯狗零食','DOGSTER PLAY · FDWP40'],[818,'G 層 · 小指蕉脆片','กล้วยเล็บมือนางอบกรอบ'],[816,'4 樓 · ICONCRAFT 朱古力','Siamaya Thailand Collection'],[817,'4 樓 · S&P 金絲蛋黃脆','ฝอยทองกรอบ'],[813,'6 樓 · After You 甜辣鹽番石榴乾'],[814,'6 樓 · After You 辣鹽菠蘿乾'],[815,'6 樓 · After You 鹹蛋麵包脆粒']]]],
- 2:[['EmSphere · G 層 Gourmet Market',[[100,'椰子糖','ลูกอมรสมะพร้าว'],[101,'鹹蛋黃即食麵','บะหมี่กึ่งสำเร็จรูปรสไข่เค็ม']]],
- ['centralwOrld · 4 樓 I 區',[[109,'MUJI · 揀泰式零食，睇產地同限期']]],
- ['Big C · 買齊先返酒店',bigCGifts]]
+ 2:[['centralwOrld · 4 樓 I 區',[[109,'MUJI · 揀泰式零食，睇產地同限期']]],
+ ['TOFU · Platinum POP 1 樓',[[122,'Soffell 防蚊液','ยากันยุง'],[123,'鼻通','ยาดม']]],
+ ['Big C Ratchadamri · 2 樓',bigCGifts]]
 };
 function dailyGifts(d,plan){
  const groups=giftGroups[d];if(!groups)return '';
  const all=groups.flatMap(g=>g[1]);
  const list=groups.map(([name,rows])=>`<h4>${name}</h4>${rows.map(([num,label,thai,url])=>`<div class="gift-row"><label><input type="checkbox" data-gift="${num}" ${done(num)?'checked':''}><span><b>${label}</b>${thai?'<small>'+thai+'</small>':''}</span></label>${url?external(url,'睇包裝'):''}</div>`).join('')}`).join('');
- const note=d===1?'買齊先上 6 樓，17:35 喺 G 層 River Park 集合。':'先買特色款，最後先買大包裝。18:45 喺 centralwOrld 4 樓 MUJI 門口集合。';
+ const note=d===1?'買齊先上 6 樓，17:35 喺 G 層 River Park 集合。':'12:45 喺 centralwOrld 集合，玩完車先去 Big C 買大包裝。';
  const dinner=plan.rows.find(r=>r.s.id==='tui'&&!r.skip),spa=plan.rows.find(r=>r.s.id==='makkha'&&!r.skip);
  const evening=d!==1?'':`<div class="night-links">${dinner?external(dinnerMap,fmt(dinner.t)+' 必食 · ตุ้ย 燒烤'):''}${spa?external(massageMap,fmt(spa.t)+' Makkha 報到'):''}</div>${spa&&!spa.done?'<p>建議 21:00 按摩 · 七人未預約　<a href="tel:+66652694447">打去問位</a></p>':''}`;
- return `<section class="gift-list">${evening}<details><summary>${d===1?'大象褲、狗狗小食同特色零食':'超市、MUJI 同 Big C 手信'} <span data-count aria-live="polite">${all.filter(([n])=>done(n)).length} / ${all.length}</span></summary>
+ return `<section class="gift-list">${evening}<details><summary>${d===1?'大象褲、狗狗小食同特色零食':'MUJI、TOFU 同 Big C 手信'} <span data-count aria-live="polite">${all.filter(([n])=>done(n)).length} / ${all.length}</span></summary>
  <p>${note} 清單同購物頁共用，剔選只儲喺呢部機。貨品以分店現貨為準。</p>${list}</details></section>`;
 }
 function planInfo(d){
@@ -4001,33 +4042,37 @@ function planInfo(d){
  const sub=d===1?'<ul>'+mallPlan.map(([time,where,line,id])=>'<li><b>'+time+' · '+where+'</b> '+action('detail',id,line)+'</li>').join('')+'</ul>':'';
  const route=preview.rows.map(r=>external(mapURL(r.s),(d?fmt(r.t)+' ':'')+esc(r.s.name))).join(' · ');
  const option=(d>0&&routeOptions(d).length)?goBtn('swapRoute','預覽替代路線',d,'go-link'):'';
- return '<section class="takeout"><div class="links17"><a href="breakfast.html">早餐外賣</a>'+textBtn('tab','手信清單','shops')+'<a href="reviews.html?v=17-evening">旅客評價</a><a href="Bangkok-17-20-Plan.pdf?v=17-evening" target="_blank" rel="noopener">行程 PDF</a></div>'+
+ return '<section class="takeout"><div class="links17"><a href="breakfast.html">早餐外賣</a>'+textBtn('tab','手信清單','shops')+'<a href="reviews.html?v=18-four">旅客評價</a><a href="Bangkok-17-20-Plan.pdf?v=18-four" target="_blank" rel="noopener">行程 PDF</a></div>'+
  '<details><summary>'+heading+'</summary><div class="fold17"><strong>'+(custom?'你嘅安排已保留，以下係新版建議':'原定路線 · 撳地名開地圖')+'</strong><p>'+route+'</p>'+sub+'<p>'+review+'</p>'+
  day.notes.map(([h,t])=>'<p><strong>'+esc(h)+'</strong>　'+esc(t)+'</p>').join('')+'<div class="refs17">'+day.links.map(([l,u])=>external(u,l)).join('')+'</div></div></details>'+
- (option||d===2||d===4?'<div class="swap17">'+(d===2?'包車行程只作後備':d===4?'確定航班先安排出街':'')+option+'</div>':'')+'</section>';
+ (option||d===2||d===4?'<div class="swap17">'+(d===2?'TopKart 普通場即場排隊':d===4?'確定航班先安排出街':'')+option+'</div>':'')+'</section>';
 }
 // Preview alternatives before applying. Do not change a traveller's notes or completed stops.
 function routeOptions(d){
  const current=state.days[d],same=JSON.stringify(current)===JSON.stringify(baseDay(d));
  const options=[];
  const omit=(id,title,why)=>{if(current.some(i=>i.id===id&&!i.status&&!i.time))options.push({id,title,why,items:structuredClone(current.filter(i=>i.id!==id))})};
- if(!same&&[1,2].includes(d)&&baseDay(d).some(row=>!current.some(i=>i.id===row.id))){
-  const proposed=baseDay(d).map(row=>current.find(i=>i.id===row.id)||row);
-  for(const obj of current)if(!proposed.includes(obj)&&(obj.status||obj.time||obj.delay||!excursion.some(i=>i.id===obj.id&&i.note===obj.note&&i.mins===obj.mins)))proposed.push(obj);
-  options.push({id:'shopping',items:proposed,title:'預覽手信路線',why:'新路線會保留自訂備註同已完成嘅站。套用前請核對次序同時間。'});
+ if(!same&&[1,2,3].includes(d)&&baseDay(d).map(i=>i.id).join()!==current.map(i=>i.id).join()){
+  const prior=d===2?[...excursion,...previousFriday]:d===3?previousSaturday:[];
+  const original=obj=>!obj.status&&!obj.time&&!obj.delay&&prior.some(i=>i.id===obj.id&&i.note===obj.note&&i.mins===obj.mins);
+  const proposed=baseDay(d).map(row=>current.find(i=>i.id===row.id&&!original(i))||row);
+  for(const obj of current)if(!proposed.includes(obj)&&!original(obj))proposed.push(obj);
+  options.push({id:'shopping',items:proposed,title:d===2?'預覽四站路線':d===3?'預覽市集同紅樓路線':'預覽手信路線',why:'保留自訂備註同已完成嘅站。套用前請核對次序同時間。'});
  }
  if(d===1)omit('sampeng','MBK 直去嵩越路','11:45 後先離開 MBK，就留多啲時間喺嵩越路食午餐。');
  if(d===2){
+  if(current.some(i=>i.id==='tofu')&&current.some(i=>i.id==='bigc'))omit('topkart','由 TOFU 直去 Big C','落雨停場或排隊太耐，就先買手信。');
   if(same){
    const items=[['herehai',85,'食蝦同蟹奄列，留意輪候時間。'],['hands',25,'開門先去，順路買斑蘭咖央包。'],['maevaree',35,'分一份芒果糯米飯。'],['benjakitti',150,'食晏、休息，天氣好先行湖邊。']].map(([id,mins,note])=>({id,mins,note,time:''}));
-   const tail=[structuredClone(current[1]),{...current[2],mins:150,note:'MUJI 同晚飯，21:20 離開。'}];
-   const scenic=[...structuredClone(excursion.slice(0,3)),{...current[1]}, {...current[2],mins:150,note:'MUJI、下午茶同晚飯，21:20 離開。'}];
-   options.push({id:'damnoensky',title:'已訂車 · 水上市場與飛機咖啡廳',why:'用水上市場、飛機咖啡廳同倫披尼公園取代兩間超市。16:50 Central Park，18:50 centralwOrld。',items:scenic});
+   const tail=[structuredClone(previousFriday[1]),{...previousFriday[2],mins:150,note:'MUJI 同晚飯，21:20 離開。'}];
+   const scenic=[...structuredClone(excursion.slice(0,3)),{...previousFriday[1]}, {...previousFriday[2],mins:150,note:'MUJI、下午茶同晚飯，21:20 離開。'}];
+   options.push({id:'damnoensky',title:'包車後備 · 水上市場與飛機咖啡廳',why:'有包車先揀。去水上市場、飛機咖啡廳同倫披尼公園。16:50 Central Park，18:50 centralwOrld。',items:scenic});
    options.push({id:'herehai',title:'唔包車 · 市區美食與公園',why:'Ekkamai 食海鮮，Thong Lo 買芒果糯米飯，下午行 Benjakitti，之後去 Central Park 同 centralwOrld。',items:[...items,...tail]});
   }
   omit('damnoen','直接去飛機咖啡廳','水上市場早上較熱鬧，遲出門可以跳過。');
   omit('aurasol','晚飯後直接返酒店','未預約按摩就早啲休息。');
  }
+ if(d===3&&same)options.push({id:'catchup',items:structuredClone(previousSaturday),title:'星期五未玩車或未買齊先揀',why:'紅樓後補去 TopKart、TOFU 同 Big C。週末冇平日學生優惠，唔需要嘅站可以略過。'});
  if(d===3)omit('bigc','手信已齊 · 買完藥妝返酒店','唔使再去一次 Big C，返酒店附近食飯。');
  if(d===3)omit('topkart','紅樓直去 TOFU','落雨或者等位太耐，可略過賽車。');
  if(d===4){
